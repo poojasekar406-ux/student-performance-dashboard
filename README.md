@@ -27,3 +27,14 @@ studentperformancedashboard/
     ├── chart1_average.png
     ├── chart2_subjects.png
     └── chart3_heatmap.png
+
+    ## 📸 Screenshots
+
+### 📊 Average Score per Student
+![Chart1](visuals/chart1_average.png)
+
+### 📚 Subject Wise Comparison
+![Chart2](visuals/chart2_subjects.png)
+
+### 🔥 Score Heatmap
+![Chart3](visuals/chart3_heatmap.png)
